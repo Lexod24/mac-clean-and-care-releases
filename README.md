@@ -19,11 +19,11 @@ so you can always change your mind.
 ## Features
 
 **Clean Now and automatic cleanup**
-- Clears outdated caches, old logs, Xcode derived data, stale Gradle, Android and iOS Simulator caches, and log files older than 30 days.
+- Moves outdated caches to the Trash, along with, old logs, Xcode derived data, stale Gradle, Android and iOS Simulator caches, and log files older than 30 days.
 - Automatic cleanup runs at most once every 7 days, and only after you agree to it the first time.
 - Your documents, photos, downloads, email, messages, passwords and browsing history are never touched.
 
-**Analyze** shows exactly what would be removed and how much space you would get back, without removing anything.
+**Analyze** previews eligible items and their size before cleanup.
 
 **Disk Usage** lists the largest folders in your home folder, read only.
 
@@ -31,7 +31,7 @@ so you can always change your mind.
 
 **Uninstaller**
 - **Apps:** every installed app with its true size (the app plus its files), last use and source (App Store, package, Homebrew, direct download). Includes search, sorting and an “Unused for 3 or 6 months” filter. Uninstall moves the app and its related files to the Trash. Reset clears only preferences, caches and saved state.
-- **Updates:** new versions of your apps from their own update feeds (Sparkle, over HTTPS) or the App Store. Only versions compatible with your macOS are shown. Nothing is installed for you.
+- **Updates:** new versions of your apps from their own update feeds (Sparkle, over HTTPS) or the App Store. Only versions compatible with your macOS are shown. The app can run Homebrew upgrades after confirmation when the installed cask can be verified.
 - **Leftovers:** files left behind by apps you already removed. Every item is checked again right before it is moved.
 - **Login Items:** agents and services that start automatically. Each one carries a signature badge: Apple, App Store, Signed (with the developer's name), Ad-hoc signed, Unsigned, Invalid signature or Program missing.
 - **History:** every operation, with one-click restore for items still in the Trash.
@@ -102,7 +102,7 @@ The result should read `Mac_Clean_and_Care-<version>.zip: OK`. Updates installed
 
 ### Full Disk Access (optional, recommended)
 
-Needed to empty old Trash items and to show Mail attachments.
+It can be needed to move files to the Trash and to show Mail attachments.
 
 - **macOS 13 and later:** System Settings › Privacy & Security › Full Disk Access › turn on **Mac Clean & Care**.
 - **macOS 10.13 to 12:** System Preferences › Security & Privacy › Privacy › Full Disk Access › click the lock › tick **Mac Clean & Care**.
@@ -111,10 +111,10 @@ Then quit and reopen the app (⋯ › Quit). The Files window has a button that 
 
 ## Privacy and safety
 
-- **No telemetry.** No analytics, no tracking and no accounts. Nothing about you or your files leaves your Mac.
-- **Network use is limited to update checks:** the daily check for new versions of Mac Clean & Care (this repository), and, in the Updates tab, your apps' own update feeds and Apple's App Store lookup service.
-- **Nothing is deleted without your confirmation**, except the automatic cleanup of rebuildable caches and old logs, which you approve once.
-- **Everything goes to the Trash**, and you can restore it from History. Items moved by the Uninstaller or the Files window are never emptied by automatic cleanup.
+- **No analytics, tracking, or accounts.**
+- **Network use:** automatic updates for Mac Clean & Care contact GitHub. Starting an update check in the Updates tab contacts app providers and sends App Store bundle identifiers and your region’s country to Apple. A confirmed Homebrew upgrade can contact Homebrew sources.
+- **Routine cleanup moves eligible files to the Trash.** Automatic cleanup requires initial consent. Empty the Trash in Finder to reclaim disk space.
+- **Recovery:** use Finder for routine cleanup, or History for items moved by the Uninstaller or Files window. Homebrew cleanup has its own confirmation and removes package caches directly.
 - **iPhone and iPad backups are never shown or touched.**
 
 ## Uninstalling
